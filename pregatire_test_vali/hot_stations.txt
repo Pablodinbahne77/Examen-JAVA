@@ -1,0 +1,4 @@
+5 | Iasi | 36.1 | 40%
+1 | Bucuresti | 35.2 | 45%
+3 | Constanta | 33.8 | 55%
+6 | Timisoara | 31.5 | 58%
